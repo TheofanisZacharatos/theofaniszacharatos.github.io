@@ -14,10 +14,11 @@ My academic and professional engagement includes editorial work, peer review, pa
 
 ## Peer-review service
 
-I have served as a peer reviewer for more than **18 international academic journals**, grouped by publisher below.
+I have served as a peer reviewer for more than **19 international academic journals**, grouped by publisher below.
 
 ### Springer Nature
 
+- [Scientific Reports](https://www.nature.com/srep/)
 - [Humanities and Social Sciences Communications](https://www.nature.com/palcomms/)
 - [Discover Sustainability](https://link.springer.com/journal/43621)
 - [Discover Food](https://link.springer.com/journal/44187)
